@@ -437,3 +437,91 @@ footer p {
     }
 
 }
+
+
+/* =============================================
+   WT LAB TASK 03 EXTENSION - JAVASCRIPT LIBRARIES
+============================================= */
+
+/* Particles.js stays behind the homepage content. */
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+#particles-js {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: auto;
+}
+
+#particles-js canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+/* Typewriter.js cursor colour follows the Campus Bites accent. */
+.Typewriter__cursor {
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+/* Vanilla Tilt.js food-card presentation. */
+.food-card {
+    transform-style: preserve-3d;
+    will-change: transform;
+}
+
+.food-card img,
+.food-card h3,
+.food-card p,
+.food-card .add-btn {
+    transform: translateZ(12px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .food-card {
+        transform: none !important;
+    }
+}
+
+
+/* =============================================
+   CAMPUS BITES - 15 LIBRARY INTEGRATION STYLES
+============================================= */
+.campus-promo { position: relative; min-height: 300px; margin: 55px 0 35px; overflow: hidden; border-radius: 18px; isolation: isolate; background: #25201c; }
+.promo-parallax { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .28; z-index: -2; }
+.promo-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,15,15,.96), rgba(15,15,15,.68)); z-index: -1; }
+.promo-content { min-height: 300px; display: flex; align-items: center; justify-content: space-between; gap: 25px; padding: 35px 6%; }
+.promo-copy { max-width: 650px; }
+.promo-kicker { color: var(--accent-color); font-size: 12px; font-weight: bold; letter-spacing: 2px; }
+.promo-copy h2 { font-size: clamp(25px, 4vw, 40px); line-height: 1.2; margin: 10px 0; }
+.promo-copy p { color: #ddd; }
+.promo-stat { margin-top: 18px; color: #fff; }
+#menu-count { color: var(--accent-color); font-size: 34px; font-weight: bold; }
+.promo-art { position: relative; width: 180px; min-width: 150px; min-height: 150px; display: grid; place-items: center; }
+#order-animation { width: 150px; height: 150px; }
+.floating-bite { position: absolute; right: -10px; top: 0; font-size: 35px; }
+.vanta-panel { min-height: 180px; margin: 30px 0; border-radius: 16px; display: grid; place-content: center; text-align: center; padding: 30px; overflow: hidden; background: #27201b; }
+.vanta-panel h2 { font-size: clamp(23px, 4vw, 34px); }
+.vanta-panel p { color: #f2c4a9; margin-top: 8px; }
+.splitting .char { display: inline-block; }
+.Typewriter__cursor { color: var(--accent-color); font-weight: bold; }
+#particles-js { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: auto; }
+#particles-js canvas { display: block; width: 100%; height: 100%; }
+.hero { position: relative; isolation: isolate; overflow: hidden; }
+.hero-content { position: relative; z-index: 1; }
+.food-card { transform-style: preserve-3d; will-change: transform; }
+.food-card img, .food-card h3, .food-card p, .food-card .add-btn { transform: translateZ(12px); }
+@media (max-width: 650px) { .promo-content { flex-direction: column; align-items: flex-start; } .promo-art { align-self: center; } }
+@media (prefers-reduced-motion: reduce) { .food-card { transform: none !important; } }
